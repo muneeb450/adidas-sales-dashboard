@@ -1,0 +1,17 @@
+# Adidas U.S. Sales Analysis — Python dependencies
+#
+# Install:  pip install -r requirements.txt
+#
+# Floors are set to versions that support the APIs this project uses
+# (e.g. seaborn.set_theme, matplotlib layout="constrained", pandas named aggregation).
+# Verified end-to-end on Python 3.14.2 with the exact versions noted in the comments.
+
+pandas>=2.2            # tested: 3.0.3
+numpy>=1.26            # tested: 2.5.1
+matplotlib>=3.8        # tested: 3.11.0
+seaborn>=0.13          # tested: 0.13.2
+
+# --- notebook runtime -------------------------------------------------------
+jupyterlab>=4.0        # tested: 4.6.1   (run/edit the notebook)
+ipykernel>=6.29        # tested: 7.3.0   (kernel the notebook executes on)
+nbconvert>=7.16        # tested: 7.17.1  (headless execution / validation)
